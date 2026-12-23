@@ -1,0 +1,69 @@
+{
+  "company": "SmartShop Demo",
+  "policies": {
+    "refund": {
+      "return_window_days": 7,
+      "processing_days": "5-7 business days",
+      "conditions": [
+        "Product must meet return eligibility conditions",
+        "Order and payment must be verified",
+        "Refund requires human approval"
+      ]
+    },
+    "cancellation": {
+      "eligible_statuses": [
+        "PROCESSING",
+        "PAYMENT_PENDING"
+      ],
+      "conditions": [
+        "Shipped orders cannot be directly cancelled",
+        "Cancellation requires human approval"
+      ]
+    },
+    "delivery": {
+      "standard_delivery": "3-7 business days",
+      "express_delivery": "1-2 business days",
+      "tracking_available": true
+    },
+    "payment": {
+      "accepted_methods": [
+        "UPI",
+        "Credit Card",
+        "Debit Card",
+        "Net Banking"
+      ],
+      "failed_payment": "Verify payment status before retrying"
+    },
+    "account": {
+      "password_recovery": "Password recovery is not self-service in this demo. Contact human support for identity verification.",
+      "locked_account": "Contact human support for identity verification",
+      "account_deletion": "Requires identity verification and human approval"
+    },
+    "invoice": {
+      "availability": "Available for successfully paid orders",
+      "instructions": "Open My Orders and select Download Invoice"
+    },
+    "shipping_address": {
+      "conditions": [
+        "Address changes are allowed before shipment",
+        "Identity verification and approval are required"
+      ]
+    },
+    "subscription": {
+      "unsubscribe": "Use the unsubscribe link in the newsletter"
+    },
+    "ordering": {
+      "instructions": [
+        "Browse the available products and select an item.",
+        "Add the item to your cart and review the order summary.",
+        "Submit the order through the website checkout."
+      ],
+      "actual_execution": "This demonstration does not place real orders. A real placement request requires human approval."
+    },
+    "support": {
+      "working_hours": "Monday-Saturday, 9 AM-6 PM IST",
+      "email": "support@example.com",
+      "human_escalation_available": true
+    }
+  }
+}

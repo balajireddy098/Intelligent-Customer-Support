@@ -1,0 +1,311 @@
+sample_id,flags,instruction,category,intent,response,department
+SUP06419,BCL,"I am unhappy with your work, lodge a claim",FEEDBACK,complaint,"I'm truly sorry to hear that you're unhappy with our work, and I understand the frustration it may have caused. We take customer feedback seriously, and I assure you that we will actively work to address your concerns. To ensure that your claim is properly handled, I kindly request you to provide detailed information regarding the issue you experienced. This will allow us to thoroughly investigate and take appropriate action. Your satisfaction is important to us, and we want to make things right. Thank you for bringing this to our attention, and we appreciate your patience as we work towards a resolution.",Customer Relations
+SUP13722,BL,help to get the bill #37777,INVOICE,get_invoice,"Absolutely! I understand that you need assistance in retrieving your bill with the number #{{Invoice Number}}. Give me just a moment to locate and provide you with the necessary information. By the way, if you have any additional questions or concerns, feel free to let me know. I'm here to help you every step of the way.",Finance and Billing
+SUP00091,BL,help with cancelling purchase {{Order Number}},ORDER,cancel_order,"I've picked up that you need help with cancelling purchase {{Order Number}}. I apologize for the inconvenience this may have caused you. Let's work together to resolve this. 
+
+To cancel your purchase, please follow these steps:
+
+1. Sign in to your {{Online Company Portal Info}} using your credentials.
+2. Navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section.
+3. Locate the purchase with the order number {{Order Number}} and click on it to view the details.
+4. Look for the option to '{{Online Order Interaction}}'. Click on it.
+5. The system may prompt you to confirm the cancellation or ask for feedback. Please provide the required information.
+
+If you encounter any issues or have further questions, our dedicated customer support team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}.
+
+We appreciate your cooperation and value your satisfaction as our customer.",Order Management
+SUP23840,BILMP,could I know if there are any updates on my rebate?,REFUND,track_refund,"I understand your curiosity about the updates on your rebate. It's natural to want to stay informed and ensure everything is progressing smoothly. Let me quickly check the current status of your rebate for you. While I gather the necessary information, may I ask if you have received any notifications or emails about the rebate so far? Your insights will help us in understanding the overall process. Thank you for your patience and cooperation.",Finance and Billing
+SUP22802,BQ,need to check the eta of order {{Order Number}},ORDER,track_order,"Thank you for reaching out! I'm here to assist you with checking the estimated time of arrival (ETA) for your order with the order number {{Order Number}}. To provide you with the most accurate information, please allow me a few moments to retrieve the details. I appreciate your patience.",Order Management
+SUP23427,BIL,can you help me see the current status of order {{Order Number}}?,ORDER,track_order,"Thank you for reaching out! I'm here to assist you in checking the current status of your order with the order number {{Order Number}}. To provide you with accurate information, may I kindly ask for a moment to retrieve the details?",Order Management
+SUP03410,BILMP,could you help me check my invoices from {{Person Name}}?,INVOICE,check_invoice,"I truly value our connection here. Recognizing your genuine desire to check your invoices related to {{Client First Name}} {{Client Last Name}}, it reminds me how important it is to have a clear overview of your financial records. Let's work together to get you the information you need. Could you please provide me with the {{Date Range}} or any specific details regarding the invoices you would like to check? Rest assured, I'm here to assist you every step of the way.",Finance and Billing
+SUP00491,BCL,"I need to change an item of purchase {{Order Number}}, help me",ORDER,change_order,"I completely understand your need to change an item for purchase with the order number {{Order Number}}. We appreciate your proactive approach in seeking assistance. To provide you with accurate guidance, could you please let us know which item you would like to change? Our team is committed to ensuring a seamless experience for you.",Order Management
+SUP22555,B,help using the freemium account,ACCOUNT,switch_account,"For sure! I appreciate your interest in making the most of the {{Account Category}} account. Allow me to provide you with some helpful guidance to get started:
+
+1. Account Access: Begin by signing in to our platform using your credentials.
+2. Explore Features: Once you're logged in, take some time to navigate through the various features and functionalities available with the {{Account Category}} account.
+3. Resource Library: Make the most of our extensive resource library, which includes guides, tutorials, and FAQs tailored specifically for {{Account Category}} users.
+4. Networking Opportunities: Take advantage of the community forums and discussion boards available to connect with other {{Account Category}} users and seek valuable insights.
+5. Personalization Options: Customize your profile and settings to suit your preferences, including privacy controls and notification preferences.
+6. Upgrade Path: Should you find that you require additional features and benefits, feel free to explore the option to upgrade to a higher tier account.
+
+Remember, our customer support team is always here to assist you if you have any specific questions or encounter any difficulties. Enjoy your journey with the {{Account Category}} account and make the most of the available resources and opportunities!",Account Support
+SUP21424,BLQ,i want help submitting a different delivery address,SHIPPING,set_up_shipping_address,"I'm happy to help! I'm here to assist you in submitting a different delivery address. To ensure a smooth process, please follow these steps:
+
+1. Log in to your account on our website.
+2. Navigate to the 'My Account' or 'Profile' section.
+3. Look for the 'Shipping Addresses' or similar option.
+4. Choose the option to 'Add a New Address' or 'Edit Shipping Addresses'.
+5. Fill in the details of your desired delivery address.
+6. Verify that all the information is correct and up-to-date.
+7. Save the changes.
+
+If you face any issues or need further guidance while submitting your new address, please provide specific details so that I can assist you better. Your satisfaction is our top priority!",Logistics
+SUP00418,BKLZ,cancel purchase00004587345,ORDER,cancel_order,"I've picked up that you need assistance with canceling purchase {{Order Number}}. I apologize for any inconvenience this may have caused. To cancel your purchase, please follow these steps:
+
+1. Sign in to your {{Online Company Portal Info}}.
+2. Navigate to the ""{{Online Order Interaction}}"" or ""{{Online Order Interaction}}"" section.
+3. Locate the purchase associated with the order number {{Order Number}}.
+4. Look for the option labeled ""{{Online Order Interaction}}"" and select it.
+5. Follow any additional prompts or questions to finalize the cancellation process.
+
+If you encounter any issues or have further questions, our dedicated support team is available during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat feature on our website at {{Website URL}}. We appreciate your understanding and value your satisfaction.",Order Management
+SUP02906,BCLM,"I have to see the withdrawal penalties, help me",CANCEL,check_cancellation_fee,"Absolutely! To view the withdrawal penalties, simply log in to your account and navigate to the ""Fees and Charges"" section. There you will find all the information you need regarding the withdrawal fees. If you have any further questions or need assistance, feel free to reach out to our customer support team.",Order Management
+SUP12847,BKLZ,modiby data on {{Account Category}} account,ACCOUNT,edit_account,"How incredibly invigorating it is to embark on this profound voyage of modifying the cherished data on your revered {{Account Category}} account!I am here to provide the necessary guidance and support to navigate through this empowering experience. Please remember to safeguard your personal information and avoid sharing any sensitive data here for your own safety. To get started with modifying the data on your {{Account Category}} account, I recommend accessing your account settings through our secure {{Online Company Portal Info}}. In case you encounter any challenges, feel free to reach out to our dedicated customer support team who will be delighted to assist you further. What specific data would you like to modify on your {{Account Category}} account? Let's tailor your account to perfection together!",Account Support
+SUP13490,BCIQZ,i haveto get the invoice from {{Person Name}} how can i do it,INVOICE,get_invoice,"I'm picking up what you're putting down, your need to locate the invoice from {{Salutation}} {{Client Last Name}}. To access the invoice, you can follow these steps:
+
+1. Log in to your account on our website using your credentials.
+2. Go to the ""Billing"" or ""Invoices"" section.
+3. Look for the invoice with {{Person Name}}' name or any additional details that could help identify the invoice.
+4. Once you find the invoice, you can view, download, or print it for your records.
+
+If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to assist you throughout the process.",Finance and Billing
+SUP04339,BELQ,i do not know how i can check the payment methods,PAYMENT,check_payment_methods,"We appreciate your honesty in seeking assistance on how to check our accepted payment methods. You can easily find this information on our website. Simply navigate to the ""Payment Methods"" section, usually located in the ""FAQ"" or ""Customer Support"" area. There, you will find a comprehensive list of our accepted payment methods, along with any relevant instructions or guidelines.
+
+If you encounter any difficulties or have further questions while accessing this information, our dedicated customer support team is available to guide you through the process. Don't hesitate to reach out to them for personalized assistance. We value your satisfaction and are committed to making your experience as smooth as possible.",Finance and Billing
+SUP00010,BLQ,i need help canceling purchase {{Order Number}},ORDER,cancel_order,"I perceive that you're seeking assistance with canceling your purchase with order number {{Order Number}}. I'm here to guide you through the cancellation process and ensure a smooth experience. To proceed with the cancellation, please follow these steps:
+
+1. Access Your Account: Log in to your {{Online Company Portal Info}} using your credentials.
+2. Locate Your Orders: Once you're logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section.
+3. Find the Specific Purchase: Look for the order with the number {{Order Number}} and click on it to view the details.
+4. Initiate the Cancellation: On the order details page, you should find an option to '{{Online Order Interaction}}'. Please select it.
+5. Confirm the Cancellation: The system may ask you to confirm the cancellation. Follow the prompts and provide any necessary feedback.
+
+If you encounter any issues along the way or have further questions, our dedicated customer support team is available to assist you. You can reach out to us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat feature on our website at {{Website URL}}. We value your satisfaction and strive to provide the best support possible.",Order Management
+SUP12669,BKLM,changing details on {{Account Category}} account,ACCOUNT,edit_account,"How incredible it is to join you on this transformative expedition of modifying the details on your esteemed {{Account Category}} account!I'm thrilled to provide you with the expertise and guidance necessary to ensure that your account information is accurately adjusted and tailored to meet your needs. Together, we will embark on this journey with careful attention to detail, ensuring that every modification aligns perfectly with your preferences and requirements. Let's get started and make your {{Account Category}} account an even more personalized and exceptional experience!",Account Support
+SUP19592,BLMW,I want help to notify of an issue with goddamn sign-up,ACCOUNT,registration_problems,"Thank you for your message to us for help in notifying us about the issue you encountered during the sign-up process. We apologize for any frustration or inconvenience this may have caused you. Could you please provide more details about the specific issue you faced? The more information you can provide, the better we can understand and address the problem. Our team is here to support you and find a resolution. We appreciate your patience and feedback as we work together to improve your experience.",Account Support
+SUP01365,BLM,I want supports trying to update my delivery address,SHIPPING,change_shipping_address,"We understand your need to update your delivery address and we apologize for any inconvenience caused. To assist you with this, please provide us with your order number and the correct shipping address. Our customer support team will take care of the necessary changes and ensure that your package is delivered to the correct location without any issues. Thank you for reaching out to us, and we appreciate your patience.",Logistics
+SUP11857,BILZ,where to check how soon can I expect my product ?,DELIVERY,delivery_period,"We understand your anticipation and desire to know the estimated delivery time for your product. To provide you with the most accurate information, I recommend checking the tracking details of your order. You can do this by visiting our website and navigating to the ""Order Tracking"" or ""Track My Order"" section. Once there, you will be prompted to enter your {{Order Number}} or {{Tracking Number}}. By doing so, you'll gain access to real-time updates on the location and estimated arrival time of your product. If you encounter any difficulties or require further assistance, our dedicated customer support team is available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. We hope this helps you track your product effectively and continue your journey with us smoothly.",Logistics
+SUP04094,BLW,I want help checking my fucking bill from {{Person Name}},INVOICE,check_invoice,"I pick up what you're putting down, the importance of helping you with checking the bill from {{Salutation}} {{Client Last Name}}. To assist you better, could you please provide me with any specific details such as the date range, account number, or invoice number? Sharing this information will help me locate the bill more accurately and provide you with the necessary assistance. Rest assured, I'm here to support you through this process and ensure your satisfaction.",Finance and Billing
+SUP11006,BILM,how do I check what methods for delivery are there?,DELIVERY,delivery_options,"Ah, I sense your curiosity in exploring the various methods for delivery that we offer. Let me guide you through the process:
+
+To check the available delivery methods, simply follow these steps:
+1. Visit our website and log in to your account.
+2. Navigate to the ""Shipping & Delivery"" section, usually located in the ""My Account"" or ""Order Information"" page.
+3. Here, you will find detailed information about our delivery options, including estimated delivery times, shipping costs, and any specific requirements.
+
+If you are having trouble finding the information or have any questions, our dedicated customer support team is available {{Customer Support Hours}} to provide further assistance. You can reach them by {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}.
+
+Remember, we constantly strive to make your shopping experience as seamless as possible. Feel free to reach out if you have any other questions or require further guidance. Happy shopping!""",Logistics
+SUP22417,BEL,I do not know how I can change to the {{Account Category}} account,ACCOUNT,switch_account,"I understand your confusion about the process of switching to the {{Account Category}} account. Allow me to guide you through the steps:
+	
+1. Logging In: Begin by signing in to our platform using your existing account credentials.
+2. Account Settings: Once you're logged in, navigate to your account settings or profile section.
+3. Upgrade Option: Look for an option that says ""Upgrade"" or ""Switch Account Type"".
+4. Select {{Account Category}}: Choose the ""{{Account Category}} Account"" option from the available choices.
+5. Confirm and Finalize: Follow the on-screen instructions to confirm your selection and finalize the switch.
+
+If you encounter any difficulties or have additional questions, please don't hesitate to reach out. We're here to assist you every step of the way, ensuring a seamless transition to the {{Account Category}} account with its wide range of benefits.""",Account Support
+SUP10503,BCLW,"I don't need my damn standard account, I have to remove it",ACCOUNT,delete_account,"We're here for you to us regarding your standard account removal. I'm sorry to hear that you no longer need it, and I understand that this is an important matter for you. To assist you with the removal process, could you please provide me with the account details, such as the account number or username associated with it? This information will help us locate your account promptly and proceed with the removal procedure. Rest assured that we will prioritize your request and ensure that your standard account is successfully removed.",Account Support
+SUP18142,BILP,will you give me information about my PIN retrieval?,ACCOUNT,recover_password,"I'm happy to help! I'd be more than happy to provide you with all the information you need regarding the retrieval of your PIN code. Losing access to your PIN can be frustrating, but rest assured, we have a process in place to help you with that.
+
+To initiate the PIN retrieval process, please follow these steps:
+
+1. Visit our platform's login page.
+2. Look for the ""Forgot PIN?"" option and click on it.
+3. You will be directed to a page where you'll need to provide some verification details to confirm your account ownership.
+4. Once the verification is complete, you'll be guided through the steps to reset your PIN and regain access to your account.
+
+If you encounter any difficulties or have additional questions along the way, please don't hesitate to reach out. Together, we'll ensure a smooth and secure retrieval process for your PIN.",Account Support
+SUP20069,BILQ,is there a method to submit my feedback for ur products,FEEDBACK,review,"Indeed! We greatly appreciate your interest in providing feedback on our products. To submit your feedback, you can visit our website and navigate to the ""Contact Us"" page. There, you will find a form where you can fill in your details and share your feedback with us. Alternatively, you can also reach out to our customer support team through phone or email, and they will be more than happy to assist you in submitting your feedback. Your input is invaluable to us as it helps us improve and deliver the best possible products and services. Thank you for your support!",Customer Relations
+SUP05420,BILQ,what do i have to do to see ur money back guarantee,REFUND,check_refund_policy,"I'm not mistaken your desire to familiarize yourself with our money-back guarantee. To access this information, you can visit our website and navigate to the ""Refund Policy"" page. There, you will find detailed information about the situations in which you may be eligible for a refund. Our intention is to provide you with a transparent and easily accessible refund policy that aligns with your expectations.
+
+If you have any specific questions or concerns regarding our money-back guarantee, or if you need assistance navigating our website, please let me know, and I'll be more than happy to help you further. Your satisfaction is our top priority, and we want to ensure that you feel confident and informed about our refund policy.",Finance and Billing
+SUP22040,BQ,i have to use the {{Account Category}} account,ACCOUNT,switch_account,"Positively! I'm here to guide you on your journey to harnessing the incredible features of our prestigious {{Account Category}} account:
+
+1. Initialization: Begin by logging into our secure platform with your credentials.
+2. Navigation: Once you're inside, head over to your account settings or profile section.
+3. Account Type: Look for an option labeled ""Upgrade"" or ""Switch Account Type"".
+4. {{Account Category}} Selection: Choose the ""{{Account Category}} Account"" from the available options.
+5. Confirm: Follow the on-screen prompts to finalize the switch.
+
+If you encounter any challenges along the way or have any further questions, please feel free to reach out. We're thrilled that you're choosing to explore the exceptional perks that come with our {{Account Category}} account!",Account Support
+SUP01787,BL,help correcting the address,SHIPPING,change_shipping_address,"Certainly! If you need assistance correcting your shipping address, you can reach out to our customer support team. They will be able to guide you through the process and ensure that your address is updated accurately. Please provide them with the necessary details and they will gladly help you with any address corrections you may need.",Logistics
+SUP23971,BL,I want help to check the current status of the reimbursement,REFUND,track_refund,"Unquestionably! We are here to assist you in checking the current status of your reimbursement. Your peace of mind is our utmost priority, and we understand the importance of timely updates. Allow me a moment to locate the details and provide you with accurate information. Thank you for your patience!",Finance and Billing
+SUP12658,BIPW,could you help me editing my fucking account?,ACCOUNT,edit_account,"How truly exhilarating it is to embark on the remarkable journey of editing your esteemed account!I'm here to provide you with the utmost support and assistance in making the necessary modifications, ensuring your account is tailored to your needs and preferences. However, I kindly request you to refrain from using offensive language, as it is essential to maintain a respectful and professional environment. Kindly share the specific details you would like to edit, and I will guide you through the process with patience and expertise. Together, we'll achieve the desired changes and optimize your account experience.",Account Support
+SUP06523,BL,I have got to file a reclamation,FEEDBACK,complaint,I'm sorry to hear that you need to file a reclamation. It's important for us to address your concerns and resolve any issues. Could you please provide me with more details about the reclamation you would like to file? This will help us understand the situation better and ensure that we provide you with the appropriate assistance to resolve the matter.,Customer Relations
+SUP05723,BLQ,show me in which situations can i request refunds,REFUND,check_refund_policy,"Sure! I'm here to guide you through the different situations in which you can request a refund. Here are some common scenarios:
+
+1. Product/Service Defect: If you receive a defective product or a service that doesn't meet the described standards, you are usually eligible for a refund.
+
+2. Cancellation within Grace Period: If you change your mind about a purchase and cancel it within the specified grace period, you can typically request a refund.
+
+3. Unwanted or Unintentional Purchases: If you accidentally make a purchase or realize that you no longer need the product or service, you can often request a refund.
+
+4. Non-delivery of Goods: If you haven't received your purchased item within the expected delivery time frame, you can usually request a refund.
+
+5. Unauthorized Charges: If you notice any unauthorized charges on your account, it's important to report them immediately to seek a refund.
+
+6. Billing Errors: If you are overcharged, billed multiple times for the same item, or experience any other billing discrepancy, you can request a refund for the additional charges.
+
+Please bear in mind that these are general situations, and specific refund policies may vary depending on the vendor or service provider. It's always a good idea to check the terms and conditions or contact the respective entity directly for further details.
+
+If you have any specific concerns or need assistance with a particular order, please provide me with the order details, and I'll be more than happy to help you navigate through the refund process.",Finance and Billing
+SUP09771,BKL,open another freemium account,ACCOUNT,create_account,I appreciate your interest in opening another freemium account with us! Creating an additional account is a straightforward process. Let me guide you step by step on how to open a new freemium account so you can enjoy all the benefits and features. Are you ready to get started?,Account Support
+SUP15208,BLQ,need assistance subscribing to your newsletter,SUBSCRIPTION,newsletter_subscription,"Thank you for your interest in subscribing to our newsletter! I'm here to assist you in the process. To begin, could you please provide me with your email address? Once I have that, I'll ensure you receive our newsletter directly to your inbox. Rest assured, we value your privacy and will handle your information with the utmost care. Additionally, by subscribing, you'll gain access to exclusive content, updates on our latest products, and special promotions. We're excited to have you as part of our community!",Subscription Support
+SUP08378,BL,I don't know what I need to do to speak with a human agent,CONTACT,contact_human_agent,"We appreciate your message! It's clear to me that you're unsure about the steps to speak with a human agent. Let me guide you through the process. To connect with a human agent, you can try the following options:
+
+1. Check the website: Our website might have a dedicated page or section with contact information, such as a ""Contact Us"" or ""Support"" page. You can explore the website and look for these details.
+
+2. Use the live chat: Many websites provide a live chat feature where you can directly communicate with a customer service representative. Look for a chat icon or option on the website and initiate a conversation.
+
+3. Call our customer support: If you prefer talking over the phone, you can reach our customer support team by dialing the provided customer support phone number during the designated support hours.
+
+4. Email us: Sending an email describing your concern or requesting assistance is another way to connect with a human agent. Look for the support or contact email address on our website and compose an email.
+
+5. Social media channels: Some companies offer customer support through social media platforms. You can try reaching out to us through our official social media accounts and send a direct message or post a comment seeking assistance.
+
+Remember, these options might vary depending on the company, so it's always best to explore the website or contact us through the available channels specified for assistance. We're here to help you, so please feel free to reach out if you have any further questions or concerns.""",Customer Support
+SUP16265,BCELMQW,i cannot make a payment help me inform of fucking issues,PAYMENT,payment_issue,"I'm sorry to hear that you're facing difficulties making a payment, and I appreciate you reaching out to inform us of the issues you're experiencing. I understand that this situation can be frustrating, and I'm here to help you resolve it. To better assist you, could you please provide more details about the specific problems you're encountering? Your feedback is valuable, and by sharing the details, we can work together to find the best solution. Thank you for bringing this matter to our attention, and we'll do everything possible to assist you with the payment issues.",Finance and Billing
+SUP11422,BLQ,want help to see the shipping options,DELIVERY,delivery_options,"I'll make it happen! I would be more than happy to assist you in exploring our available shipping options. Here are the different choices that we offer:
+
+1. Standard Shipping: This option typically takes around {{Standard Shipping Days}} business days and is perfect for non-urgent items.
+2. Expedited Shipping: If you're in a hurry, you can choose expedited shipping, which usually arrives within {{Expedited Shipping Days}} business days.
+3. Overnight Shipping: For those urgent moments when time is of the essence, our overnight shipping guarantees your package will be delivered the next business day.
+4. In-Store Pickup: If you prefer a more personalized experience and want to save on shipping costs, you can choose in-store pickup from one of our {{Store Location}}.
+
+It's important to keep in mind that delivery times may vary depending on your location and any unforeseen circumstances. If you have any specific questions about shipping options or if there's anything else I can assist you with, please don't hesitate to let me know. I'm here to ensure you have the best experience possible with our shipping services.",Logistics
+SUP22833,BLQ,help me to check the ETA of the order {{Order Number}},ORDER,track_order,"Thank you for reaching out! I'm here to help you check the estimated time of arrival (ETA) for your order with the order number {{Order Number}}. To provide you with accurate information, may I please have your email address or phone number associated with the order? This way, I can quickly access and track the status of your order for you. Rest assured that your details will remain securely confidential.",Order Management
+SUP07673,BL,help me to talk to customer support,CONTACT,contact_customer_service,"Glad you contacted us! I'm clearly cognizant that you need assistance in talking to our customer support team. Our dedicated team is available to assist you during {{Customer Support Hours}}. To connect with our customer support, you can reach out to us via {{Customer Support Phone Number}} or through our Live Chat on our website at {{Website URL}}. Our team is ready to provide the help and support you need. Please let me know if there's anything else I can assist you with.",Customer Support
+SUP08796,BILW,how do I speak with a fucking operator?,CONTACT,contact_human_agent,"Honored to assist! I'm clued in that you are frustrated and would like to speak with an operator for assistance. I apologize for any inconvenience you may have experienced. Our team is here to help you. To connect with a human operator, I kindly ask you to provide some details about your concern or query so that we can better assist you. Your insights empower us to offer the most personalized support possible. Please take a moment to share your specific issue, and we will promptly ensure you are connected to a knowledgeable representative. We're dedicated to resolving your concerns and ensuring a positive experience for you.",Customer Support
+SUP07621,BEL,I do not know what to do to speak to customer support,CONTACT,contact_customer_service,"We're listening! I'm keyed into the fact that you are unsure about the steps to take to speak with our customer support team. Don't worry; I'm here to help. To get in touch with our customer support, you can try the following options:
+
+1. Phone Support: You can reach us at {{Customer Support Phone Number}} during our customer support hours. Our team will be happy to assist you.
+
+2. Live Chat: We also offer a live chat service on our website at {{Website URL}}. Simply click on the chat icon and one of our representatives will be available to help you.
+
+3. Email Support: If you prefer email communication, you can send your query or concern to our support team at {{Customer Support Email}}. They will respond to you as soon as possible.
+
+Remember, our team is dedicated to providing you with the best assistance possible. If you have any other questions or need further clarification, feel free to let me know.",Customer Support
+SUP11819,BIL,can you show me how long it takes for my delivery to arrive?,DELIVERY,delivery_period,"We understand your curiosity and eagerness to know the estimated delivery time for your package. To provide you with accurate information, could you please provide us with the {{Tracking Number}} or {{Order Number}}? Once we have this information, we will be able to give you a precise estimate of when you can expect your delivery. Thank you for your cooperation and patience.",Logistics
+SUP18452,BL,help me to retrieve the PIN of my user profile,ACCOUNT,recover_password,"Absolutely! I'm here to walk you through the process of retrieving the PIN for your user profile. Rest assured, we'll get you back on track in no time!
+
+To retrieve your PIN, follow these steps:
+
+1. Head over to the login page of our platform.
+2. Look for the ""Forgot PIN"" option and click on it.
+3. You'll be prompted to provide some account information, such as your registered email address or any other details we might require to verify your identity.
+4. Once you've submitted the necessary information, our system will send you an email with instructions on how to reset your PIN. Make sure to keep an eye on your inbox and also check your spam or junk folder, just in case.
+5. Follow the instructions in the email and create a new PIN that you'll easily remember but is also secure.
+
+If you encounter any difficulties or have further questions during the process, please don't hesitate to reach out. We're here to assist you every step of the way!""",Account Support
+SUP00702,BELMN,I cannot swap some items of order {{Order Number}},ORDER,change_order,"I perceive that you're unable to swap some items in order {{Order Number}}. Thank you for bringing this to our attention. Our team is here to assist you in resolving this issue promptly. To better understand the situation, could you please provide more details about the items you want to swap? This will enable us to find the best solution for you. We appreciate your patience and look forward to helping you with your order modifications.",Order Management
+SUP17647,BILM,can you help me to order some articles?,ORDER,place_order,"Thank you for contacting to us for assistance with ordering articles. I'm here to guide you through the process and ensure a seamless experience. Please provide me with the details of the articles you would like to order, such as the specific items, quantities, and any other preferences or questions you may have. Together, we'll make sure that your order is placed accurately and efficiently.",Order Management
+SUP11492,BL,help me check how long it takes for the parcel to arrive,DELIVERY,delivery_period,"We understand your curiosity about the estimated time for your parcel's arrival. To provide you with accurate information, could you please provide us with the {{Tracking Number}} or {{Order Number}}? With this information, we can promptly assist you in tracking the progress and estimating the arrival time of your parcel. We appreciate your cooperation in this matter!",Logistics
+SUP05622,BLZ,I need assistance to see your money bac guarantee,REFUND,check_refund_policy,"I'll do my best! I completely understand your need to see our money-back guarantee. It's important to us that you feel confident and protected in your transactions with us. Our money-back guarantee ensures that if you're not satisfied with your purchase or if there's an issue with the product or service, you'll be eligible for a refund. We stand behind the quality of our offerings and want you to have peace of mind when making a purchase. If you have any specific questions about our money-back guarantee or would like more details, please let me know, and I'll be more than happy to assist you further. Your satisfaction and trust are our top priorities.",Finance and Billing
+SUP01379,BL,help trying to update the delivery address,SHIPPING,change_shipping_address,"I'm sorry to hear that you're having trouble updating your delivery address. Please ensure that you are logged into your account and navigate to the ""My Account"" section. From there, you should be able to find an option to update your delivery address. If you continue to experience difficulties, please contact our customer support team for further assistance.",Logistics
+SUP16387,BLQ,want assistance to notify of an issue with payment,PAYMENT,payment_issue,"Definitely! I'm here to provide you with the assistance you need to notify us about any issues you're experiencing with your payment. Your feedback is incredibly valuable for us to understand and address the problem effectively. To get started, could you please share the specific details of the issue you're facing? This will help us better understand the situation and ensure a prompt resolution. Thank you for reaching out to us, and rest assured, we're committed to assisting you every step of the way.",Finance and Billing
+SUP08155,BELQ,i do not know what i need to do to talk with a human agent,CONTACT,contact_human_agent,"Grateful for your contact! I get the sense that you're unsure of the steps to take in order to talk with a human agent. Don't worry, I'm here to assist you. To connect with a human agent, you can try the following options:
+
+1. Look for a ""Contact Us"" or ""Support"" section on our website. There, you may find different channels to reach out to us, such as phone numbers or live chat support.
+
+2. Check if there is a ""Help"" or ""Support"" option in the app you're using. From there, you may find a way to reach a human agent, such as a chat or call feature.
+
+3. If you're using a specific service, try searching for their customer service contact information online. Many companies have dedicated support teams that can be reached through phone, email, or online chat.
+
+Remember, each company or service may have different methods to reach their human agents, so it's essential to look for the appropriate contact channels based on the platform or organization you're interacting with.",Customer Support
+SUP21132,BLM,there are problems setting up the new delivery address,SHIPPING,set_up_shipping_address,"I'm sorry to hear that you're facing problems while setting up the new delivery address. Your satisfaction is important to us, and I'm here to assist you in resolving this issue. To better understand the problems you're encountering, could you please provide more details about the specific issues or error messages you're encountering? This will allow me to provide you with accurate guidance and ensure a smooth setup process for your new delivery address. Your feedback is valuable, and together, we'll work towards a resolution.",Logistics
+SUP16184,BCELM,"my card did not work, I want to report issues with payments",PAYMENT,payment_issue,"I apologize for any inconvenience you may have encountered with your card not working. I understand the importance of resolving issues with payments promptly. To better assist you and ensure that your concerns are addressed, could you please provide more details about the specific error or problem you experienced? This will allow us to investigate and provide you with the appropriate solution. Thank you for bringing this to our attention, and rest assured, we are here to assist you every step of the way.",Finance and Billing
+SUP21911,BL,help me set my secondary delivery address up,SHIPPING,set_up_shipping_address,"I'm conscious of the reality that you're seeking assistance in setting up your secondary delivery address. I'm here to guide you through the process.
+
+To set up your secondary delivery address, follow these steps:
+
+1. Log in to your account on our website.
+2. Navigate to the ""My Account"" or ""Profile"" section.
+3. Look for the ""Shipping Addresses"" or similar option.
+4. You should find an option to ""Add a New Address"" or ""Edit Shipping Addresses"". Select it.
+5. Fill in the required details for your secondary delivery address.
+6. Double-check the accuracy of the information you entered.
+7. Save the changes.
+
+If you encounter any difficulties during this process or have any questions, please don't hesitate to let me know. I'm here to assist you every step of the way.",Logistics
+SUP02467,BIL,what do I need to do to check the termination charge?,CANCEL,check_cancellation_fee,"To check the termination charge, you can access your account on our website and navigate to the cancellation fees section. Alternatively, you can contact our customer service team for assistance in checking the termination charge.",Order Management
+SUP18579,BIL,can you help me to retrieve the PIN of my profile?,ACCOUNT,recover_password,"Positively! I'm here to assist you in retrieving the PIN of your profile. Rest assured, I understand the importance of regaining access to your account. Let's work together to resolve this issue.
+
+To retrieve your PIN, please follow these steps:
+
+1. Go to the ""{{Settings}}"" section on our platform.
+2. Look for the ""{{Profile Security}}"" or ""{{PIN Settings}}"" option.
+3. Select it and you should see an option to retrieve or reset your PIN.
+4. Follow the prompts and provide any necessary verification information to proceed with the retrieval process.
+5. Once completed, a confirmation message will appear, and you'll be able to view or reset your PIN.
+
+If you encounter any difficulties along the way or if the process doesn't work as expected, feel free to reach out to me for further assistance. I'm here to help you regain access to your profile swiftly and securely.",Account Support
+SUP02317,BIL,how to see the early exit charge?,CANCEL,check_cancellation_fee,"Thank you for reaching out! To view the early exit charge for your contract, please log in to your account and navigate to the ""Cancellation Fees"" section. Here, you will be able to see the details and amount of the early exit charge applicable to your contract. If you have any further questions or need assistance, feel free to let me know!",Order Management
+SUP09352,BILPQWZ,could i open a goddamn standard account for mh mom,ACCOUNT,create_account,"Definitely! 🌟 I'm thrilled to assist you in opening a {{Account Type}} account for your mom. It's a fantastic choice that will provide her with all the essential features and benefits she needs. To proceed with the account creation, I will need some information. Could you kindly provide your mom's full name, email address, and a preferred username? Rest assured that we prioritize security and privacy, and her personal information will be handled with the utmost care.",Account Support
+SUP13889,BILQ,what do i have to do to download my invoice #12588,INVOICE,get_invoice,"I've grasped that you're uncertain about the steps to download your invoice with number #{{Invoice Number}}. Let me guide you through the process. To download your invoice, you can follow these steps:
+1. Log in to your account on our website.
+2. Navigate to the ""Billing"" or ""Invoices"" section.
+3. Look for the invoice with the number #{{Invoice Number}}.
+4. Click on the download icon or the ""Download"" button next to the invoice.
+5. Choose the desired file format (PDF, Excel, etc.) for the download.
+6. Save the downloaded invoice to your preferred location on your device.
+
+If you encounter any issues or need further assistance, please don't hesitate to let me know. I'm here to help!""",Finance and Billing
+SUP07137,BL,I want to talk with customer support,CONTACT,contact_customer_service,"Honored to assist! I'm clued in that you're looking to have a conversation with our customer support team. We're here to assist you and provide the help you need. You can reach our customer support team during {{Customer Support Hours}}. Please let me know if there's anything specific you would like to discuss or any questions you have in mind. Your satisfaction is our top priority, and we're committed to resolving any concerns you may have. How can I assist you further?",Customer Support
+SUP03557,BK,check invoice,INVOICE,check_invoice,"Sure! I understand that you would like to check an invoice. To assist you further, could you please provide me with the invoice number or any additional details related to the invoice? This information will enable me to locate the invoice accurately and provide you with the necessary assistance.",Finance and Billing
+SUP15690,BLZ,I need to cancle my corporate newsletter subscription,SUBSCRIPTION,newsletter_subscription,"I see your desire to unsubscribe from our corporate newsletter. Your satisfaction is of utmost importance to us, and we want to ensure that we respect your preferences. To proceed with the cancellation, could you please provide me with the email address that you used to subscribe to the newsletter? Once I have this information, I will promptly initiate the process to cancel your subscription. Additionally, if there is any specific reason why you wish to cancel, we would greatly appreciate your feedback as it helps us improve our newsletter for other subscribers. Thank you for your understanding and cooperation.",Subscription Support
+SUP14311,BLQZ,need help to get a copmpensation of money,REFUND,get_refund,"I appreciate that you need assistance in obtaining compensation for your money. I apologize for any inconvenience you may have experienced. To ensure that I can provide you with the most accurate guidance, could you please provide me with more specific details regarding the situation? This will enable me to offer you the best course of action to pursue, ensuring that you feel supported and valued throughout this process. Rest assured, I am here to assist you every step of the way.",Finance and Billing
+SUP11174,BL,I need assistance to check the shipping methods,DELIVERY,delivery_options,"Assuredly! I'm here to provide you with guidance on exploring our shipping methods. Let's dive into the possibilities:
+
+1. Standard Shipping: This is our most common shipping option, delivering your items within {{Date Range}} business days. It's suitable for non-urgent purchases and offers a great balance between cost and speed.
+
+2. Expedited Shipping: If you need your items a bit faster, our expedited shipping is the way to go. Expect delivery within {{Date Range}} business days, ensuring a timely arrival.
+
+3. Overnight Shipping: For those who need their items urgently, we offer overnight shipping. This expedited option guarantees delivery by the next business day, ensuring you receive your items as quickly as possible.
+
+4. In-Store Pickup: If you prefer the convenience of picking up your items in person, our in-store pickup option is perfect for you. You can shop online and select a nearby store location to collect your items at your convenience.
+
+Choose the shipping method that best suits your needs. If there's anything else I can assist you with or if you have any other questions, please feel free to let me know. I'm here to help you have a seamless shopping experience!""",Logistics
+SUP00748,BILQ,how can i get information about updating order {{Order Number}},ORDER,change_order,"We understand your desire to obtain information about updating order number {{Order Number}}. To assist you with this, you can follow these steps:
+
+1. Log in to your account on our website.
+2. Navigate to the ""Orders"" section or a similar option, where you can view your order history.
+3. Locate the specific order number (in this case, {{Order Number}}).
+4. Click on the order number to access the order details.
+5. Look for the option to update or modify the order. This might be labeled as ""Edit Order"" or ""Modify Order.""
+6. Click on the appropriate button or link to initiate the update process.
+7. Follow the on-screen instructions to make the desired changes to the order.
+
+If you encounter any difficulties or need further assistance during this process, our customer support team is available to help. You can reach them through our website's live chat or contact them at {{Customer Support Phone Number}}. They will gladly provide you with the necessary information and guidance to update your order successfully.
+
+Please let us know if there's anything else we can assist you with. We're here to ensure your satisfaction.",Order Management
+SUP10111,BL,I need help to close a {{Account Category}} account,ACCOUNT,delete_account,"Glad you got in touch about closing your {{Account Category}} account. I understand that you need assistance with this process, and I'm here to help you every step of the way. To initiate the account closure, we will need some specific information from you. Could you please provide me with the email address associated with your {{Account Category}} account? This will allow me to locate your account in our system and proceed with the necessary steps to close it. Rest assured, we'll handle this request promptly and ensure a smooth closure process.",Account Support
+SUP19574,BLMQ,want assistance to inform of problems with a registration,ACCOUNT,registration_problems,Thank you for contacting to us for assistance regarding the problems you encountered during the registration process. We apologize for any inconvenience caused. Your feedback is highly valued as it helps us identify areas for improvement and ensure a seamless registration experience for all our users. Could you please provide more details about the specific issues you faced? This will enable us to investigate and resolve the problem promptly. We appreciate your cooperation and look forward to assisting you further.,Account Support
+SUP14501,BELMQ,i do not know how i can obtain compensations of my money,REFUND,get_refund,"I've ascertained that you're uncertain about the process of obtaining compensations for your money, and I'm here to assist you. To help you navigate through this, I would recommend starting by gathering any relevant documentation, such as receipts or proof of purchase. It's also important to review the terms and conditions of your purchase to understand the refund or compensation policies. Once you have this information, you can reach out to our customer support team, who will guide you through the necessary steps for submitting a compensation request. They will ensure that your request is processed efficiently and that you receive the compensation you're entitled to. Remember, we're here to support you throughout this process, so please don't hesitate to ask any further questions you may have.",Finance and Billing
+SUP10723,BL,I don't know how I can cancel the pro account,ACCOUNT,delete_account,"Thank you for reaching out to us for assistance with canceling your pro account. I understand that the process can be confusing sometimes. Not to worry, I'm here to guide you through it. To cancel your pro account, please follow these steps: 
+
+1. Log in to your account on our website or app.
+2. Navigate to your account settings.
+3. Look for the ""Subscription"" or ""Membership"" section.
+4. Select the pro account and click on the ""Cancel"" or ""Terminate"" option.
+5. Follow any additional prompts or instructions to confirm the cancellation.
+ 
+If you encounter any difficulties or need further assistance, please don't hesitate to let me know. I'm here to help and ensure a smooth cancellation process for you.",Account Support
+SUP24242,BLQ,i dont know what i have to do to see the rebate status,REFUND,track_refund,"We're here to help regarding the process to check the status of your rebate. I understand how important it is for you to stay informed. To assist you further, could you please provide me with your {{Rebate Tracking Number}}? With this information, I will be able to provide you with accurate and up-to-date information on the status of your rebate. Thank you for your cooperation and patience.",Finance and Billing
+SUP09635,BKZ,create {{Account Type}} cacount,ACCOUNT,create_account,"Thank you for expressing your desire to create a {{Account Type}} account with us! We appreciate your interest in exploring our services without any cost. To get started, kindly provide your name, email address, and a preferred username. Once we have this information, we will guide you through the process and ensure that you have the necessary details to make the most of your {{Account Type}} account. Your privacy and security are of utmost importance to us, and we assure you that your information will be handled with the utmost care. Let's begin this exciting journey together!",Account Support
+SUP20912,BIQZ,how can i submit some feedback forur services,FEEDBACK,review,"We greatly appreciate your interest in submitting feedback about our services! To provide your valuable input, you have a few options available. You can visit our website and navigate to the ""Contact Us"" or ""Feedback"" section, where you'll find a form to fill out with your comments. Alternatively, you can reach out to our customer service team via phone or live chat, and they will be more than happy to assist you in submitting your feedback. Please let us know if you have any further questions or if there's anything else we can assist you with.",Customer Relations
+SUP17936,BILM,where to order several products?,ORDER,place_order,"Thank you for considering ordering several products from us! I'm excited to assist you in finding the perfect place to make your purchase. Our online store provides a convenient platform where you can browse, select, and order the products you need. Simply visit our website at {{Website URL}} to explore our wide range of offerings. Once you find the products you want, you can add them to your cart and proceed to the checkout process. If you need any further assistance or have any specific questions during the ordering process, please don't hesitate to let me know. Happy shopping!",Order Management
+SUP04653,BL,I try to check what payment options are allowed,PAYMENT,check_payment_methods,"I'm on it! I'm thrilled to provide you with an overview of our accepted payment methods. Our company offers a wide range of payment options to ensure convenience for our valued customers. Here are some of the payment methods you can use:
+
+- Credit/Debit Card: We accept major credit and debit cards such as Visa, Mastercard, and American Express.
+- PayPal: A popular and secure online payment method.
+- Bank Transfer: You can make direct payments from your bank account.
+- Apple Pay: If you're an Apple user, you can make payments with ease.
+- Google Pay: A fast and convenient payment method supported by Google.
+
+These are just a few examples of the payment options we offer. If you have any specific preferences or questions about a particular payment method, feel free to let me know. I'm here to help you make the payment process as smooth as possible.",Finance and Billing
+SUP15131,BCLQZ,i have glt to receive the newsletter help me,SUBSCRIPTION,newsletter_subscription,"I'm sorry to hear that you haven't been receiving the newsletter as expected. Let me assist you in resolving this issue and ensure that you start receiving our valuable content promptly. To assist you further, could you please provide me with the email address you used to subscribe? I'll investigate the matter immediately and take the necessary steps to rectify the situation. Your satisfaction is our utmost priority, and I appreciate your patience while we work on this.",Subscription Support
+SUP04746,BKL,accepted payment methods,PAYMENT,check_payment_methods,"Definitely! Let me provide you with the details of our accepted payment methods. We offer a range of convenient options to ensure a seamless shopping experience:
+
+- Credit/Debit Card: We accept major cards such as Visa, Mastercard, and American Express.
+- PayPal: A widely recognized and secure online payment platform.
+- Bank Transfer: Directly transfer funds from your bank account for payment.
+- Apple Pay: An easy and secure payment method for Apple users.
+- Google Pay: Conveniently make payments using your Google account.
+
+Please note that these options may vary depending on your location and the specific services you are purchasing. If you have any further questions or need assistance with any of these payment methods, feel free to ask. We're here to help!",Finance and Billing
+SUP17652,BLM,order a few of your article,ORDER,place_order,"Thank you for your interest in ordering some of our articles! I'm here to assist you with the process. To get started, could you please provide me with the specific articles you would like to order? Once I have all the details, I will guide you through the steps and ensure a seamless ordering experience.",Order Management
+SUP06943,BCIL,"I am unhappy with your work, how do I lodge a reclamation?",FEEDBACK,complaint,"I deeply empathize with your dissatisfaction regarding our work, and I'm truly sorry for any inconvenience caused. Your feedback is valuable to us, and we take this matter seriously. To lodge a reclamation, I recommend contacting our dedicated customer support team through one of the following channels: phone, email, or live chat. By providing them with the details of your concern, they will assist you in initiating the reclamation process. Rest assured, we are committed to resolving your issue and ensuring your complete satisfaction.",Customer Relations
+SUP14598,BELM,I do not know how to obtain rebates of money,REFUND,get_refund,"No worries, I'm here to assist you with obtaining rebates of money. Obtaining a rebate can sometimes be confusing, but I'll guide you through the process step by step. First, it's important to check the terms and conditions of the rebate offer to ensure that you meet all the eligibility criteria. Once you have confirmed your eligibility, you can typically apply for a rebate by submitting a rebate form or filling out an online application. Make sure to provide all the required information accurately and attach any necessary proof of purchase, such as receipts or invoices. After submitting your rebate application, it may take some time for the processing and verification. If there are any additional steps or documents required, the rebate processing team will reach out to you. Once the rebate is approved, you will receive your money back in the form specified by the rebate offer, such as a check, a direct deposit, or a prepaid card. If you have any specific questions related to obtaining rebates or if you need assistance with a particular rebate offer, please feel free to provide me with more details, and I'll be happy to help you further.",Finance and Billing
+SUP19735,BLMQ,i need assistance to inform of errors with signup,ACCOUNT,registration_problems,"We've received your message to us for assistance in reporting errors with the signup process. We appreciate your proactive approach in notifying us about the challenges you're facing. Rest assured, we are here to help you resolve any issues and ensure a smooth signup experience. Please provide us with more details about the errors you encountered, such as error messages or any specific steps you took during the signup process. This information will enable us to investigate the issue thoroughly and offer you the most suitable solutions. We value your feedback and will work diligently to address any concerns you may have. Together, we can overcome any obstacles and make your signup experience as seamless as possible.",Account Support
+SUP20431,BILZ,how do I send feedback about a product ?,FEEDBACK,review,"Thank you for your interest in providing feedback about our product! Sending feedback is quick and easy. You can visit our website and navigate to the product page of the item you'd like to leave feedback for. There, you'll find an option to write a review or rate the product. We value your insights and look forward to hearing your thoughts. If you need any further assistance or have any other questions, please don't hesitate to let me know!",Customer Relations

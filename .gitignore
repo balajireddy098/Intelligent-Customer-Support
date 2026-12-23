@@ -1,0 +1,54 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
+.cache/
+coverage/
+htmlcov/
+
+# Frontend build and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+
+# Local database
+*.db
+*.db.backup
+*.db.bak
+*.db-journal
+*.db-wal
+*.db-shm
+backups/
+**/*-backup*.db
+
+# Dataset files
+data/raw/*.csv
+data/processed/*.csv
+data/raw/*.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store

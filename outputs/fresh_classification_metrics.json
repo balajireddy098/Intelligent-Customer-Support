@@ -1,0 +1,34 @@
+{
+    "dataset": "Bitext Customer Support",
+    "model": "qwen3:4b",
+    "random_seed": 42,
+    "held_out_dataset_size": 4854,
+    "evaluated_samples": 81,
+    "intent_count": 27,
+    "category_count": 11,
+    "correct_intent_predictions": 64,
+    "intent_metrics": {
+        "accuracy": 0.7901,
+        "macro_precision": 0.8315,
+        "macro_recall": 0.7619,
+        "macro_f1": 0.7747
+    },
+    "category_metrics": {
+        "accuracy": 0.8642,
+        "macro_precision": 0.9103,
+        "macro_recall": 0.8287,
+        "macro_f1": 0.8537
+    },
+    "department_metrics": {
+        "accuracy": 0.8642,
+        "macro_precision": 0.9018,
+        "macro_recall": 0.9036,
+        "macro_f1": 0.8758
+    },
+    "average_latency_seconds": 9.06,
+    "median_latency_seconds": 9.06,
+    "p95_latency_seconds": 10.66,
+    "total_inference_seconds": 734.23,
+    "execution_errors": 0,
+    "unknown_predictions": 10
+}
